@@ -1,4 +1,4 @@
-const cacheName = "repminder-v26";
+const cacheName = "repminder-v27";
 const assets = [
   "./",
   "./index.html",

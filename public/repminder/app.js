@@ -253,7 +253,7 @@ const trainingDays = [
 
       ["day6-pull-up-challenge", "懸垂チャレンジ", "限界 × 2"],
 
-      ["day6-neutral-pull-up", "ニュートラルグリップ懸垂", "1〜3 × 2", "並行グリップ"],
+      ["day6-chin-up", "チンアップ（逆手）", "1〜3 × 2", "ニュートラルの代替。バーに平行ハンドルがないため"],
 
       ["day6-scapular-pull-up", "スキャプラプルアップ", "15 × 2"],
 
