@@ -279,6 +279,30 @@ const characters = [
       "最後は大胆です。近い距離で全力応援してくれます。"
     ],
     expressions: ["| |", ">_>", "^o^", "\\o/", "o(^-^)o", "!!▽!!"]
+  },
+  {
+    id: "vivi",
+    name: "ViVi",
+    mood: "明るく元気",
+    profile: "ボクっ子で甘えん坊。最初から懐き気味で、継続するほどどんどん距離が近づくタイプ。",
+    voiceLabel: "ViVi voice",
+    poster: "./assets/vivi-training.webp",
+    video: "./assets/vivi-training-live.mp4",
+    audioPrefix: "",
+    trainingRate: 1.05,
+    giftRate: 1.1,
+    levelCurve: 1,
+    speech: { pitch: 1.3, rate: 1 },
+    stages: ["はじめまして", "様子見中", "ちょっと懐いた", "仲良し", "大好き", "最高の相棒"],
+    notes: [
+      "はじめまして！ボク、ViViだよ。これから一緒にがんばろうね。",
+      "少しずつ慣れてきたところ。継続が伝わってきてるよ。",
+      "なんだか懐いてきちゃった。今日の一歩もちゃんと見てるよ。",
+      "すっかり仲良し！この流れ、とってもいい感じだね。",
+      "大好きが増えてるよ。あなたの継続がボクの元気の源だよ。",
+      "最高の相棒だね！これからもずっと隣で応援するよ。"
+    ],
+    expressions: ["._.", "^_^", "^-^", "o(^-^)o", "☆▽☆", "♡▽♡"]
   }
 ];
 
@@ -290,7 +314,7 @@ const gifts = [
     description: "静かな子に刺さりやすい、きれいな記念品。",
     cost: 20,
     xp: 46,
-    fit: { sin: 0.82, mermaid: 1.4, lilian: 0.88 }
+    fit: { sin: 0.82, mermaid: 1.4, lilian: 0.88, vivi: 1.0 }
   },
   {
     id: "jelly",
@@ -299,7 +323,7 @@ const gifts = [
     description: "トレーニング後に渡しやすい実用品。",
     cost: 35,
     xp: 86,
-    fit: { sin: 0.96, mermaid: 0.92, lilian: 1.32 }
+    fit: { sin: 0.96, mermaid: 0.92, lilian: 1.32, vivi: 1.0 }
   },
   {
     id: "crystal",
@@ -308,7 +332,7 @@ const gifts = [
     description: "無機質で特別感のある高価なプレゼント。",
     cost: 80,
     xp: 220,
-    fit: { sin: 1.42, mermaid: 1.06, lilian: 0.96 }
+    fit: { sin: 1.42, mermaid: 1.06, lilian: 0.96, vivi: 1.0 }
   },
   {
     id: "bouquet",
@@ -317,7 +341,7 @@ const gifts = [
     description: "落ち着いた距離感で気持ちを伝える贈り物。",
     cost: 50,
     xp: 125,
-    fit: { sin: 1.04, mermaid: 1.3, lilian: 0.84 }
+    fit: { sin: 1.04, mermaid: 1.3, lilian: 0.84, vivi: 1.0 }
   },
   {
     id: "band",
@@ -326,7 +350,7 @@ const gifts = [
     description: "一緒に動くきっかけになるスポーティな贈り物。",
     cost: 60,
     xp: 145,
-    fit: { sin: 0.92, mermaid: 0.78, lilian: 1.42 }
+    fit: { sin: 0.92, mermaid: 0.78, lilian: 1.42, vivi: 1.0 }
   },
   {
     id: "ribbon",
@@ -335,7 +359,7 @@ const gifts = [
     description: "静かで特別な雰囲気がある、SIN向けの贈り物。",
     cost: 45,
     xp: 112,
-    fit: { sin: 1.36, mermaid: 0.9, lilian: 0.96 }
+    fit: { sin: 1.36, mermaid: 0.9, lilian: 0.96, vivi: 1.0 }
   },
   {
     id: "music",
@@ -344,7 +368,7 @@ const gifts = [
     description: "やさしい音色で、落ち着いた子に届きやすい。",
     cost: 70,
     xp: 172,
-    fit: { sin: 1.08, mermaid: 1.34, lilian: 0.88 }
+    fit: { sin: 1.08, mermaid: 1.34, lilian: 0.88, vivi: 1.0 }
   },
   {
     id: "whistle",
@@ -353,7 +377,7 @@ const gifts = [
     description: "元気なトレーニング相棒にぴったりの贈り物。",
     cost: 55,
     xp: 136,
-    fit: { sin: 0.9, mermaid: 0.82, lilian: 1.38 }
+    fit: { sin: 0.9, mermaid: 0.82, lilian: 1.38, vivi: 1.0 }
   }
 ];
 

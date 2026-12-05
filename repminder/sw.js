@@ -1,4 +1,4 @@
-const cacheName = "repminder-v65";
+const cacheName = "repminder-v66";
 let reminderTimer = null;
 let reminderPayload = null;
 const assets = [
