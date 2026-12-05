@@ -210,12 +210,12 @@ const trainingDays = [
 const characters = [
   {
     id: "sin",
-    name: "ViVi",
+    name: "SIN",
     mood: "静かに見守る",
     profile: "継続すると少しずつ距離が近づくタイプ。",
-    voiceLabel: "ViVi voice",
-    poster: "./assets/vivi-training.webp",
-    video: "./assets/vivi-training-live.mp4",
+    voiceLabel: "SIN voice",
+    poster: "./assets/SINEDITOR_1080-1920.png",
+    video: "./assets/sineditor-live-wallpaper.mp4",
     audioPrefix: "",
     trainingRate: 1,
     giftRate: 0.9,
